@@ -1,3 +1,5 @@
+import CopyrightYear from "@/components/CopyrightYear";
+
 export default function Footer() {
   return (
     <footer id="visit" className="border-t border-white/10 bg-black/40">
@@ -15,7 +17,7 @@ export default function Footer() {
           <p className="mt-3 text-sm text-white/60">
             [Shop address here]
             <br />
-            [City, State]
+            City, Abuja.
           </p>
         </div>
         <div>
@@ -25,12 +27,12 @@ export default function Footer() {
             <br />
             Sunday: 12:00pm to 7:00pm
             <br />
-            Phone: [your number]
+            Whatsapp/Phone: +2348036444903
           </p>
         </div>
       </div>
       <p className="border-t border-white/10 py-6 text-center text-xs text-white/40">
-        © {new Date().getFullYear()} Iya Calabar. All rights reserved.
+                © <CopyrightYear /> Iya Calabar. All rights reserved.
       </p>
     </footer>
   );

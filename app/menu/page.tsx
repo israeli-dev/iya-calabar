@@ -1,5 +1,5 @@
 import { Suspense } from "react";
-import Navbar from "@/components/Navbar";
+import SiteNav from "@/components/SiteNav"; 
 import Footer from "@/components/Footer";
 import MenuList from "@/components/MenuList";
 import MenuSkeleton from "@/components/MenuSkeleton";
@@ -12,7 +12,7 @@ export const metadata = {
 export default function MenuPage() {
   return (
     <main>
-      <Navbar />
+      <SiteNav />
       <section className="mx-auto max-w-6xl px-6 pb-24 pt-32">
         <div className="mb-14 text-center">
           <p className="text-sm uppercase tracking-[0.4em] text-gold">

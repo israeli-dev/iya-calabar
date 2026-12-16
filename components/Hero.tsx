@@ -1,9 +1,9 @@
 "use client";
 
-import Link from "next/link";
 import { motion } from "framer-motion";
+import type { ReactNode } from "react";
 
-export default function Hero() {
+export default function Hero({ secondaryCta }: { secondaryCta?: ReactNode }) {
   return (
     <section
       className="relative flex min-h-screen items-center justify-center overflow-hidden"
@@ -57,12 +57,7 @@ export default function Hero() {
           >
             See today&apos;s food
           </a>
-          <Link
-            href="/signup"
-            className="rounded-full border border-white/30 px-8 py-3 font-semibold transition hover:border-gold hover:text-gold"
-          >
-            Create account
-          </Link>
+          {secondaryCta}
         </motion.div>
       </div>
 

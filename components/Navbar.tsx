@@ -1,9 +1,9 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useState } from "react";
+import { useEffect, useState, type ReactNode } from "react";
 
-export default function Navbar() {
+export default function Navbar({ authSlot }: { authSlot?: ReactNode }) {
   const [scrolled, setScrolled] = useState(false);
 
   useEffect(() => {
@@ -26,21 +26,13 @@ export default function Navbar() {
           Iya Calabar
         </Link>
         <div className="flex items-center gap-6 text-sm">
-          <a href="#dishes" className="hidden hover:text-gold sm:block">
+          <Link href="/menu" className="hidden hover:text-gold sm:block">
             Menu
-          </a>
-          <a href="#visit" className="hidden hover:text-gold sm:block">
+          </Link>
+          <Link href="/#visit" className="hidden hover:text-gold sm:block">
             Visit us
-          </a>
-          <Link href="/login" className="hover:text-gold">
-            Log in
           </Link>
-          <Link
-            href="/signup"
-            className="rounded-full bg-gold px-5 py-2 font-semibold text-black transition hover:brightness-110"
-          >
-            Sign up
-          </Link>
+          {authSlot}
         </div>
       </nav>
     </header>

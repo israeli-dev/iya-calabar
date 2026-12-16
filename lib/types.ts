@@ -13,3 +13,5 @@ export type Category = {
   sort_order: number;
   foods: Food[];
 };
+
+export type AuthState = { error?: string; message?: string } | null;
